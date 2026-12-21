@@ -223,6 +223,14 @@ findings. They never raise and never do IO, which keeps them trivially
 testable: pass a string through `Farol.check/2` with `only:` and assert on
 the findings.
 
+## sponsors
+
+<p align="center">
+  <a href="https://github.com/sponsors/zoedsoupe">
+    <img src="https://raw.githubusercontent.com/zoedsoupe/zoedsoupe/master/sponsorkit/sponsors.svg" alt="Sponsors" />
+  </a>
+</p>
+
 ## license
 
 MIT. Built by [zeetech](https://zeetech.io), de minoria pra minoria.

@@ -39,7 +39,10 @@ defmodule Farol.MixProject do
   defp package do
     [
       licenses: ["MIT"],
-      links: %{"GitHub" => @source_url},
+      links: %{
+        "GitHub" => @source_url,
+        "Sponsor" => "https://github.com/sponsors/zoedsoupe"
+      },
       files: ~w(lib .formatter.exs mix.exs README.md LICENSE)
     ]
   end
